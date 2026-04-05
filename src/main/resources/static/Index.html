@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JWT Student App</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>JWT Student App</h1>
+
+    <div id="messageBox"></div>
+
+    <hr>
+
+    <h2>Register</h2>
+    <form id="registerForm">
+        <label for="registerUsername"></label><input type="text" id="registerUsername" placeholder="Enter username" required>
+        <label for="registerPassword"></label><input type="password" id="registerPassword" placeholder="Enter password" required>
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <h2>Login</h2>
+    <form id="loginForm">
+        <label for="loginUsername"></label><input type="text" id="loginUsername" placeholder="Enter username" required>
+        <label for="loginPassword"></label><input type="password" id="loginPassword" placeholder="Enter password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    <hr>
+
+    <h2>Token Info</h2>
+    <button onclick="showSavedToken()">Show Saved Token</button>
+    <button onclick="logoutUser()">Logout</button>
+
+    <hr>
+
+    <h2>Get All Students (Protected API)</h2>
+    <button onclick="getAllStudents()">Load Students</button>
+
+    <hr>
+
+    <h2 id="studentFormTitle">Add Student</h2>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
+
+        <input type="text" id="name" placeholder="Enter name" required>
+        <input type="email" id="email" placeholder="Enter email" required>
+        <input type="text" id="phone" placeholder="Enter phone" required>
+        <input type="text" id="course" placeholder="Enter course" required>
+        <input type="text" id="city" placeholder="Enter city">
+        <input type="date" id="dob">
+        <input type="text" id="gender" placeholder="Enter gender">
+        <input type="text" id="address" placeholder="Enter address">
+
+        <button type="submit" id="studentSubmitBtn">Add Student</button>
+        <button type="button" class="secondary" onclick="showSavedToken()">Show Saved Token</button>
+        <button type="button" class="secondary" onclick="getAllStudents()">Load Students</button>
+        <button type="button" onclick="logoutUser()">Logout</button>
+    </form>
+
+    <hr>
+
+    <h2>Students List</h2>
+    <div id="studentsList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
